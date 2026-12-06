@@ -1,6 +1,6 @@
 %define _empty_manifest_terminate_build 0
 Name:           goverlay
-Version:        1.8.10
+Version:        2.0
 Release:        1
 Summary:        Graphical UI to help manage Vulkan/OpenGL overlays
 Group:          Graphics/Utilities
@@ -8,6 +8,7 @@ License:        GPLv3
 URL:            https://github.com/benjamimgois/goverlay
 Source0:        https://github.com/benjamimgois/goverlay/archive/%{version}/%{name}-%{version}.tar.gz
 
+BuildRequires:	appstream-util
 BuildRequires:	make
 BuildRequires:  lazarus
 BuildRequires:  pkgconfig(gl)
