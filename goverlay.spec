@@ -46,6 +46,13 @@ sed -i 's/qt5/qt6/' goverlay.lpi
 %{_bindir}/%{name}
 %{_datadir}/applications/*.desktop
 %{_datadir}/metainfo/*.metainfo.xml
+%{_datadir}/goverlay/assets/
+%{_datadir}/goverlay/bgmod/
+%{_datadir}/goverlay/data/
+%{_datadir}/goverlay/languages/
 %{_iconsdir}/hicolor/*x*/apps/io.github.benjamimgois.goverlay.png
+%{_iconsdir}/hicolor/scalable/apps/io.github.benjamimgois.goverlay.svg
 %{_libexecdir}/%{name}
+%{_libexecdir}/bgmod*
+%{_libexecdir}/pascube
 %{_mandir}/man1/%{name}.1.*
