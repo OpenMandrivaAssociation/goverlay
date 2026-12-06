@@ -12,7 +12,9 @@ BuildRequires:	appstream-util
 BuildRequires:	make
 BuildRequires:  lazarus
 BuildRequires:  pkgconfig(gl)
+BuildRequires:	pkgconfig(sdl2)
 BuildRequires:  pkgconfig(x11)
+BuildRequires:	pkgconfig(zlib)
 Requires:       mangohud
 Requires:       (p7zip or 7zip)
 Recommends:     git
